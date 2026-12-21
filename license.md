@@ -187,4 +187,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Borderlands 3 · Updated 2026-12-20 · Shared under the MIT License*
+*Borderlands 3 · Updated 2026-12-21 · Shared under the MIT License*
